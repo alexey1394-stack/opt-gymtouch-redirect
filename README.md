@@ -1,2 +1,3 @@
-# opt-gymtouch-redirect
-Переадресация opt.gymtouch.ru → chinasportshow.ru
+# opt.gymtouch.ru
+
+Настройки публикации страницы для opt.gymtouch.ru.
